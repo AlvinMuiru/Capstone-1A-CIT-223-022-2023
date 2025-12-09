@@ -1,0 +1,82 @@
+/* RESET - Ensures consistent box model across browsers */
+* {
+    box-sizing: border-box; /* Crucial: includes padding/border in width calculation */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+/* MAIN CONTAINER - Centers the site */
+.container {
+    width: 80%;
+    margin: 0 auto; /* Top/Bottom 0, Left/Right Auto centers it */
+    background-color: #fff;
+    border: 1px solid #ddd; /* Box Model: Border */
+}
+
+/* HEADER & NAV */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px; /* Box Model: Padding */
+    text-align: center;
+}
+
+nav {
+    background-color: #444;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block; /* Makes list items sit side-by-side */
+    margin: 0 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 15px;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+/* SECTIONS */
+.content-section {
+    padding: 20px;
+    overflow: hidden; /* FIX: Clears floats inside this container */
+}
+
+/* BOX MODEL COLUMNS (Example for Menu or Gallery) */
+.card {
+    float: left; /* The "Old School" way to make columns */
+    /*height: 320 px;*/
+    width: 30%;  /* 3 columns roughly */
+    margin: 1.5%; 
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    background-color: #fafafa;
+    height: 200px; 
+    overflow: hidden; 
+}
+
+/* FOOTER */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    clear: both; /* Ensures footer sits below floated elements */
+}
